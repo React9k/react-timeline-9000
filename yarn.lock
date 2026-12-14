@@ -1136,10 +1136,10 @@
     react-measure "^2.5.2"
     react-syntax-highlighter "^15.5.0"
 
-"@famiprog-foundation/tests-are-demo@^1.4.2":
-  version "1.4.2"
-  resolved "https://registry.yarnpkg.com/@famiprog-foundation/tests-are-demo/-/tests-are-demo-1.4.2.tgz#c24db582f17eac8ea221c0eb2999b58aa13e6189"
-  integrity sha512-sGcF1ZMGLJZSMa/q/3fHU6AsjqSqMZIpZ/JbhRH6j9/77DmUl9F95FD4jKGplvUGzQiznVVITbHMhVClzhRYNQ==
+"@famiprog-foundation/tests-are-demo@^1.6.0":
+  version "1.6.0"
+  resolved "https://nexus.xops-online.com/repository/npm-public/@famiprog-foundation/tests-are-demo/-/tests-are-demo-1.6.0.tgz#0a9be837e651f9e2059a9babb6bd5abc52d363ab"
+  integrity sha512-s8Kh7UYd9AdqwygQiCJn9P2ZZvxqTbzRWNeGE0QR4VGhafDVtmNKTdWW6Zmy4alzWx1ElfVTlVBtQTNeo+rxmQ==
   dependencies:
     "@famiprog-foundation/scriptable-ui" "^2.0.1"
     "@famiprog-foundation/utils" "^1.0.0"
